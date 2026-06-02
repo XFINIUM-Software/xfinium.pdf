@@ -27,9 +27,12 @@ namespace PDFViewer
 
             InitializeComponent();
             documentView.Document = visualDocument;
+            thumbnailsView.Document = visualDocument;
             contentLocator = new PdfVisualContentLocator(documentView);
             isSearchInitialized = false;
         }
+
+        private const string ApplicationName = "XFINIUM.PDF Viewer - WPF";
 
         private PdfVisualDocument visualDocument;
 
@@ -57,6 +60,7 @@ namespace PDFViewer
         private void Window_Closing(object sender, System.ComponentModel.CancelEventArgs e)
         {
             documentView.Dispose();
+            thumbnailsView.Dispose();
             visualDocument.Dispose();
         }
 
@@ -336,12 +340,12 @@ namespace PDFViewer
 
         private void documentView_BeforePageDelete(object sender, PdfVisualPageDeleteEventArgs e)
         {
-            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the current page?", "XFINIUM.PDF Viewer - WPF", MessageBoxButton.YesNo, MessageBoxImage.Question) == MessageBoxResult.Yes;
+            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the current page?", ApplicationName, MessageBoxButton.YesNo, MessageBoxImage.Question) == MessageBoxResult.Yes;
         }
 
         private void documentView_BeforeAnnotationDelete(object sender, PdfVisualAnnotationDeleteEventArgs e)
         {
-            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the selected annotation?", "XFINIUM.PDF Viewer - WPF", MessageBoxButton.YesNo, MessageBoxImage.Question) == MessageBoxResult.Yes;
+            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the selected annotation?", ApplicationName, MessageBoxButton.YesNo, MessageBoxImage.Question) == MessageBoxResult.Yes;
         }
 
         private void documentView_AnnotationToolTipContentRequested(object sender, PdfVisualAnnotationToolTipContentRequestedEventArgs e)
@@ -388,6 +392,11 @@ namespace PDFViewer
                     }
                 }
             }
+        }
+
+        private void thumbnailsView_BeforePageDelete(object sender, PdfVisualPageDeleteEventArgs e)
+        {
+            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the current page?", ApplicationName, MessageBoxButton.YesNo, MessageBoxImage.Question) == MessageBoxResult.Yes;
         }
 
         private void cbxZoom_SelectionChanged(object sender, SelectionChangedEventArgs e)

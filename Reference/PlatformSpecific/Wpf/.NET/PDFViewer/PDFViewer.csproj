@@ -78,7 +78,7 @@
     <None Remove="Resources\Text.Underline.png" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="XFINIUM.PDF.View.NET.Wpf" Version="15.2.0.0" />
+    <PackageReference Include="XFINIUM.PDF.View.NET.Wpf" Version="15.3.0.0" />
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Resources\Annotations.Circle.png" />
@@ -138,6 +138,12 @@
     <Resource Include="Resources\Text.Squiggly.png" />
     <Resource Include="Resources\Text.Strikeout.png" />
     <Resource Include="Resources\Text.Underline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Tab.Thumbnails.png" />
+    <Resource Include="Resources\Thumbnails.Delete.png" />
+    <Resource Include="Resources\Thumbnails.Rotate90CCW.png" />
+    <Resource Include="Resources\Thumbnails.Rotate90CW.png" />
   </ItemGroup>
 
 </Project>

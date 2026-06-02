@@ -5,7 +5,7 @@ The [**XFINIUM.PDF**](https://xfiniumpdf.com/xfinium-pdf-crossplatform/xfinium-p
 The complete list of features is available below.  
 If you are looking a feature that is not listed, feel free to  [contact us](https://xfiniumpdf.com/xfinium-pdf-contact-us.html)  and we'll help.
 
-**SUPPORTED PLATFORMS**
+### SUPPORTED PLATFORMS 
 - .NET Framework 4.x
 - Windows Forms
 - Xamarin.Mac
@@ -20,14 +20,10 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Universal Windows Platform
 - .NET Core 2.x/3.x
 - .NET Standard 2.x
-- .NET 5 / 6 / 7 / 8 / 9 / 10
+- .NET 5 / 6 / 7 / 8/ 9 / 10
 
-
-**DOCUMENT FEATURES**
-
+### DOCUMENT FEATURES
 - Create and load PDF documents from files and streams
-- Convert PDF documents to images (see **PDF RENDERING** below)
-- Display PDF documents in Windows Forms & WPF applications (see **PDF VIEWING** below)
 - Grid layout and/or flow layout modes
 - Save PDF files in PDF/A-1B, PDF/A-2 B/U, PDF/A-3 B/U format-
 - Save PDF files in PDF/UA-1 format
@@ -44,7 +40,6 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Add and remove PDF pages
 - Page boxes - media box, crop box, art box, trim box and bleed box
 - Page labeling ranges (page numbering)
-- Page user units
 - Extract pages from external PDF files
 - Append PDF pages
 - Fast PDF merging
@@ -52,7 +47,7 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Document incremental updates
 - Partial document loading and saving
 
-**LOGICAL STRUCTURE & TAGGED PDF & ACCESSIBILITY**
+### LOGICAL STRUCTURE & TAGGED PDF & ACCESSIBILITY
 - Logical document structure
 - Tagged PDF
 - Structure tree and structure elements
@@ -64,10 +59,8 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Automatic tagging of flow documents
 - Extraction of page content with associated logical structure information
 
-**FLOW DOCUMENT FEATURES**
+### FLOW DOCUMENT FEATURES
 - Mixed formatted text
-- Left-to-Right and Right-to-Left text 
-- Complex scripts  
 - Superscript/subscript text
 - Images
 - Form XObjects
@@ -78,7 +71,7 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Automatic tagging for accessibility
 - Before/After draw events for flow content
 
-**SECURITY**
+### SECURITY
 - User and owner passwords
 - Document access rights
 - 40 bit and 128 bit RC4 encryption
@@ -86,7 +79,7 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Content redaction
 - Disable text copy/paste
 
-**DIGITAL SIGNATURES**
+### DIGITAL SIGNATURES
 - Approval and certifying digital signatures with X509 certificates
 - Basic CMS and PAdES digital signatures with SHA256 / SHA384 / SHA512
 - Signature timestamps
@@ -102,7 +95,7 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Extract the certificate from digital signatures
 - Save the signed copy of a PDF document
 
-**GRAPHICS FEATURES**
+### GRAPHICS FEATURES
 - Grid layout for fixed content positioning
 - Flow layout for relative content positioning
 - All PDF color spaces: DeviceRGB, DeviceCMYK, DeviceGray, Indexed, CalGray, CalRGB, Lab, ICC, Separation, DeviceN and PANTONE colors
@@ -113,8 +106,6 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Images (see Images section) and form XObjects
 - Transparency groups
 - Single line and multi line text with vertical and horizontal alignment, including justified text
-- Left-to-Right and Right-to-Left text 
-- Complex scripts  
 - Extended graphics states with support for fill and stroke alpha, blend modes and overprinting
 - Affine transformations: multiply, translate, rotate and scale
 - Shadings - function, axial and radial
@@ -126,40 +117,14 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Formatted content (paragraphs, text blocks, styled text, links inside text, bullet lists)
 - Tables (simple and composite cells, column spans, row spans, borders)
 
-**FONTS**
+### FONTS
 - Standard PDF fonts, Western and CJK
 - Type1 fonts
 - Type3 fonts
 - Ansi and Unicode TrueType fonts with support for font sub-setting
 - Disable text copy/paste for Unicode TrueType fonts
 
-**COMPLEX SCRIPTS**
-- Left-to-Right and Right-to-Left text
-- Complex scripts:	
-  - Arabic	
-  - Bengali	
-  - Devanagari	
-  - Gujarati	
-  - Gurmukhi	
-  - Hebrew	
-  - Kannada	
-  - Kashmiri	
-  - Khmer	
-  - Kurdish	
-  - Lao	
-  - Malayalam	
-  - Myanmar Burmese	
-  - Oriya	
-  - Persian	
-  - Sindhi	
-  - Tamil	
-  - Telugu	
-  - Thai	
-  - Urdu	
-  - Uyghur 
-
-
-**IMAGES**
+### IMAGES
 - Load images from files and streams
 - Bmp, Png, Gif, Jpeg, Jpeg2000, Tiff and Raw images
 - Automatic image type detection
@@ -172,7 +137,7 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Alternate images for printing
 - SVG to PDF conversion
 
-**BARCODES**
+### BARCODES
 - Built in vector barcode engine, no barcode images or barcode fonts
 - Unidimensional barcodes:
   - Generic barcodes: Codabar, Code 11, Code 25, Code 25 Interleaved, Code 39, Code 39 Extended, Code 93, Code 93 Extended, Code 128 A, Code 128 B, Code 128 C, COOP 25, Matrix 25, MSI/Plessey
@@ -182,7 +147,7 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Bidimensional barcodes:
   - DataMatrix, QR, PDF417, Micro PDF417, Codablock F, Code 16K
 
-**PDF ANNOTATIONS**
+### PDF ANNOTATIONS
 - Add, edit and remove PDF annotations
 - Standard and custom appearance for annotations
 - Flatten annotations
@@ -190,13 +155,11 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
   - Text (sticky notes) annotations
   - Rubber stamp annotations
   - Square and circle annotations
-  - Cloud square annotations
   - File attachment annotations
   - Link annotations (hyperlinks)
   - Line annotations
   - Ink annotations
   - Polygon and polyline annotations
-  - Cloud polygon annotations
   - Text markup annotations: highlight, underline, strikeout, squiggly
   - Free text (typewriter) annotations
   - Sound annotations
@@ -205,18 +168,16 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
   - Redaction annotations
   - 3D annotations with support for: views, projections, lighting schemes, cross sections, backgrounds and animations
 
-**PDF FORMS (Acrobat forms)**
+### PDF FORMS (Acrobat forms)
 - Create, load and save PDF forms
 - Add, edit, remove and rename form fields
 - Support for text box fields, combo box fields, list box fields, push button fields, check box fields, radio button fields, signature fields
 - Read/Write (fill) form fields
-- Left-to-Right and Right-to-Left text 
-- Complex scripts  
 - Create custom appearances for field widgets
 - Flatten form fields
 - Form actions (see PDF actions)
 
-**PDF ACTIONS**
+### PDF ACTIONS
 - Add, edit and remove PDF actions
 - Set actions at document level, page level, annotation level and form field level
 - Supported actions:
@@ -231,16 +192,16 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
   - Reset form actions - reset form fields to default values
   - Hide actions - show or hide form fields
 
-**PDF FUNCTIONS**
+### PDF FUNCTIONS
 - Sample based functions (Type 0)
 - Exponential functions (Type 2)
 - Stitching functions (Type 3)
 - Postscript calculator functions (Type 4)
 
-**TEXT SEARCH**
+### TEXT SEARCH
 - Search text in PDF pages with support for regular search, case sensitive search, whole word search and regular expression search
 
-**CONTENT EXTRACTION**
+### CONTENT EXTRACTION
 - Extract text with position information at fragment level and glyph level
 - Extract text as words with position information at word level and glyph level
 - Extract text as lines with position information at line level and glyph level
@@ -251,39 +212,36 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Extract optional content groups as vector drawings
 - Extract page content as vector drawings
 
-**CONTENT TRANSFORMATION**
+### CONTENT TRANSFORMATION
 - Convert page content to RGB
 - Convert page content to CMYK
 - Convert page content to Grayscale
 - Convert images to Grayscale
 - Replace page images
 - Remove page images
-- Enhanced contextual information for path, text and image operators
-- High performance read-only page content analysis
 
-**CONTENT REDACTION**
+### CONTENT REDACTION
 - Text redaction
 - Image redaction
 - Redaction annotations
 
-**PDF PORTFOLIOS**
+### PDF PORTFOLIOS
 - Create and load PDF portfolios
 - Define portfolio attributes and define sort order for portfolio items
 - Add and remove portfolio items
 - Organize portfolio items into folders
 
-**LOW LEVEL COS API**
+### LOW LEVEL COS API
 - Add, edit and remove COS objects
 - Supported COS objects: strings, numbers, names, booleans, nulls, arrays, dictionaries and streams
 
-**PDF RENDERING (Viewer Edition Only)**
+### PDF RENDERING (Viewer Edition Only)
 - Render PDF pages to images: RAW, BMP, GIF, JPG, PNG and TIFF
-- Ultra-high dpi support for PDF to image conversion (output images up to 65536x65536 pixels)
 - ARGB, RGBA, BGRA, RGB, BGR and Grayscale byte layouts for RAW images
 - PDF to multipage TIFF (color / grayscale / B&W CCITT G4),
 - Supported PDF features for rendering:
   - Filters: Flate, LZW, ASCII 85, ASCII Hex, CCITT Fax, DCT, JBIG2
-  - Colorspaces: RGB, CMYK, Gray, CalRGB, CalGray, Lab, ICC, Indexed, Separation, DeviceN
+  - Colorspaces: RGB, CMYK, Gray, CalRGB, CalGray, Lab, ICC, Indexed,  Separation, DeviceN
   - Shadings: function based, axial and radial
   - Patterns: colored, uncolored and shading
   - Blend modes: all
@@ -296,11 +254,14 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
   - Annotations: all types
   - Form fields: all types
 - Selective page content rendering: turn on/off vector graphics, text, images, annotations and form fields
-- Turn on/off layer visibility for PDF to image conversion
 - Support for external graphic engines for improved rendering speed
-- Multi-threaded PDF to image conversion
 
-**PDF VIEWING (Viewer Edition Only)**
+### PDF VIEWING (Viewer Edition Only)
+- Included controls:
+  * **PdfDocumentView** - PDF viewer control for displaying and interacting with PDF files
+  * **PdfThumbnailsView** - PDF viewer control for displaying PDF page thumbnails
+
+#### PdfDocumentView
 - Display PDF files in Windows Forms and WPF applications (.NET and .NET Framework supported)
 - Document zoom
   * Fixed value zoom (100%, 200%, etc)
@@ -345,7 +306,7 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
   * Edit and remove annotations from code or using the default annotation context menu
   * Move and resize annotations
   * Select one or more annotations (CTRL + mouse or draw a selection rectangle) for group manipulation
-- PDF Form
+- PDF Forms
   * Fill PDF forms
   * Add new form fields
     - Textbox
@@ -372,3 +333,12 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
     - Make same size
     - Distribute horizontally
     - Distribute vertically
+
+#### PdfThumbnailsView
+- Display PDF page thumbnails in Windows Forms and WPF applications (.NET and .NET Framework supported)
+- Thumbnail zoom - adjust thumbnails to desired size
+- Flexible page layouts
+  * Column based layout - display thumbnails in multiple columns with dynamic columns support
+  * Row based - display thumbnails in multiple rows
+- Pages management
+  * Rotate and delete pages using optional toolbar or context menu

@@ -34,6 +34,8 @@ namespace PDFViewer
             InitDefaultApearances();
         }
 
+        private const string ApplicationName = "XFINIUM.PDF Viewer";
+
         private bool searchInitialized;
 
         private PdfVisualContentLocator contentLocator;
@@ -70,7 +72,7 @@ namespace PDFViewer
             cmsOpen.Show(pt, ToolStripDropDownDirection.BelowRight);
         }
 
-        private void tsOpenIncremental_Click(object sender, EventArgs e)
+        private void tsmpOpenIncremental_Click(object sender, EventArgs e)
         {
             // In incremental mode the viewer loads only the required parts for display.
             // Incremental load mode is achieved by loading the source file directly in the viewer.
@@ -84,7 +86,7 @@ namespace PDFViewer
             }
         }
 
-        private void tsOpenFull_Click(object sender, EventArgs e)
+        private void tsmOpenFull_Click(object sender, EventArgs e)
         {
             // In full mode the viewer loads the whole file in memory.
             // Full load mode is achieved by loading the source file in a PdfFixedDocument and then loading the fixed document in the viewer.
@@ -119,7 +121,7 @@ namespace PDFViewer
 
         private void tscbxZoom_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if ((tscbxZoom.SelectedItem == null) ||
+            if ((tscbxZoom.SelectedItem == null ) || 
                 !int.TryParse(tscbxZoom.SelectedItem.ToString(), NumberStyles.Integer, CultureInfo.InvariantCulture, out int zoom))
             {
                 zoom = 100;
@@ -493,6 +495,39 @@ namespace PDFViewer
             pdfView.AnnotationToolTips = tsmiShowAnnotationTooltips.Checked ? new PdfVisualAnnotationToolTip() : null;
         }
 
+        private void tsbThumbnailsRotate90CCW_Click(object sender, EventArgs e)
+        {
+			int rotation = pdfDocument.Pages[thumbnailsView.PageNumber].Rotation;
+			rotation -= 90;
+			if (rotation < 0)
+			{
+				rotation += 360;
+			}
+            pdfDocument.Pages[thumbnailsView.PageNumber].Rotation = rotation;
+        }
+
+        private void tsbThumbnailsRotate90CW_Click(object sender, EventArgs e)
+        {
+			int rotation = pdfDocument.Pages[thumbnailsView.PageNumber].Rotation;
+			rotation += 90;
+			rotation %= 360;
+            pdfDocument.Pages[thumbnailsView.PageNumber].Rotation = rotation;
+        }
+
+        private void tsbThumbnailsDelete_Click(object sender, EventArgs e)
+        {
+            if (pdfDocument.Pages.Count == 1)
+            {
+                MessageBox.Show("Last page in the document cannot be deleted.", ApplicationName, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            if (MessageBox.Show("Are you sure you want to delete the current page?", ApplicationName, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+            {
+                pdfDocument.Pages.RemoveAt(thumbnailsView.PageNumber);
+            }
+        }
+
         private void pdfView_UserInteractionModeChanged(object sender, EventArgs e)
         {
             tsbPan.Checked = pdfView.UserInteractionMode == PdfUserInteractionMode.PanAndScan;
@@ -551,12 +586,12 @@ namespace PDFViewer
 
         private void pdfView_BeforeAnnotationDelete(object sender, PdfVisualAnnotationDeleteEventArgs e)
         {
-            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the selected annotation?", "XFINIUM.PDF Viewer", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
+            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the selected annotation?", ApplicationName, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
         }
 
         private void pdfView_BeforePageDelete(object sender, PdfVisualPageDeleteEventArgs e)
         {
-            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the current page?", "XFINIUM.PDF Viewer", MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
+            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the current page?", ApplicationName, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
         }
 
         private void pdfView_AnnotationToolTipContentRequested(object sender, PdfVisualAnnotationToolTipContentRequestedEventArgs e)
@@ -603,14 +638,23 @@ namespace PDFViewer
             }
         }
 
+        private void thumbnailsView_BeforePageDelete(object sender, PdfVisualPageDeleteEventArgs e)
+        {
+            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the current page?", ApplicationName, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
+        }
+
         private void EnableTools(bool enable)
         {
             tsbSave.Enabled = enable;
             tsbClose.Enabled = enable;
+            tsbSelectContent.Enabled = enable;
             tsbComment.Enabled = enable;
             tsbForms.Enabled = enable;
             tsbMarkupText.Enabled = enable;
             tsbSearch.Enabled = enable;
+            tsbThumbnailsDelete.Enabled = enable;
+            tsbThumbnailsRotate90CCW.Enabled = enable;
+            tsbThumbnailsRotate90CW.Enabled = enable;
         }
 
         private void UpdateActiveMultiTool(ToolStripButton multiTool)
@@ -630,7 +674,7 @@ namespace PDFViewer
             }
         }
 
-        private void ToggleMultiTool(ToolStripButton multiTool, PdfUserInteractionMode userInteractionMode)
+        private void ToggleMultiTool (ToolStripButton multiTool, PdfUserInteractionMode userInteractionMode)
         {
             if (multiTool.Checked)
             {

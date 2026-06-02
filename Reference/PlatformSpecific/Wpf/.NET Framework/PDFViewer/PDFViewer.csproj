@@ -105,6 +105,7 @@
     </EmbeddedResource>
     <Compile Include="MainWindow.Commands.Activities.cs" />
     <Compile Include="MainWindow.Commands.Search.cs" />
+    <Compile Include="MainWindow.Commands.Thumbnails.cs" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -173,6 +174,14 @@
     <Resource Include="Resources\Text.Squiggly.png" />
     <Resource Include="Resources\Text.Strikeout.png" />
     <Resource Include="Resources\Text.Underline.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Thumbnails.Delete.png" />
+    <Resource Include="Resources\Thumbnails.Rotate90CCW.png" />
+    <Resource Include="Resources\Thumbnails.Rotate90CW.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Tab.Thumbnails.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
