@@ -30,27 +30,27 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AppForm));
-            Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout pdfColumnBasedPageDisplayLayout1 = new Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout(0);
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance20 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance21 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance22 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance23 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance24 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance25 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance26 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance27 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance28 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance29 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance30 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance31 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance32 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance33 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance34 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance35 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance36 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout pdfColumnBasedPageDisplayLayout3 = new Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance37 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance38 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout pdfColumnBasedPageDisplayLayout2 = new Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout(0);
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance1 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance2 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance3 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance4 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance5 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance6 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance7 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance8 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance9 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance10 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance11 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance12 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance13 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance14 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance15 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance16 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance17 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout pdfColumnBasedPageDisplayLayout1 = new Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance18 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance19 = new Xfinium.Pdf.View.PathVisualAppearance();
             this.tsMain = new System.Windows.Forms.ToolStrip();
             this.tsbOpen = new System.Windows.Forms.ToolStripButton();
             this.tsbSave = new System.Windows.Forms.ToolStripButton();
@@ -150,6 +150,8 @@
             this.cmsOpen = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.tsmpOpenIncremental = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmOpenFull = new System.Windows.Forms.ToolStripMenuItem();
+            this.toolStripSeparator11 = new System.Windows.Forms.ToolStripSeparator();
+            this.tsbThumbnailsAllowPagesReorder = new System.Windows.Forms.ToolStripButton();
             this.tsMain.SuspendLayout();
             this.tscApp.BottomToolStripPanel.SuspendLayout();
             this.tscApp.ContentPanel.SuspendLayout();
@@ -499,7 +501,9 @@
             this.tsThumbnails.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
             this.tsbThumbnailsRotate90CCW,
             this.tsbThumbnailsRotate90CW,
-            this.tsbThumbnailsDelete});
+            this.tsbThumbnailsDelete,
+            this.toolStripSeparator11,
+            this.tsbThumbnailsAllowPagesReorder});
             this.tsThumbnails.Location = new System.Drawing.Point(3, 3);
             this.tsThumbnails.Name = "tsThumbnails";
             this.tsThumbnails.Size = new System.Drawing.Size(229, 25);
@@ -537,6 +541,7 @@
             // 
             // thumbnailsView
             // 
+            this.thumbnailsView.AllowDrop = true;
             this.thumbnailsView.Anchor = ((System.Windows.Forms.AnchorStyles)((((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Bottom) 
             | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
@@ -546,7 +551,7 @@
             this.thumbnailsView.GraphicRendererFactory = null;
             this.thumbnailsView.Location = new System.Drawing.Point(3, 29);
             this.thumbnailsView.Name = "thumbnailsView";
-            this.thumbnailsView.PageDisplayLayout = pdfColumnBasedPageDisplayLayout1;
+            this.thumbnailsView.PageDisplayLayout = pdfColumnBasedPageDisplayLayout2;
             this.thumbnailsView.Size = new System.Drawing.Size(229, 680);
             this.thumbnailsView.TabIndex = 0;
             this.thumbnailsView.Text = "Thumbnails View";
@@ -554,36 +559,36 @@
             // 
             // pdfView
             // 
-            this.pdfView.AnnotationSelectionRectangleAppearance = pathVisualAppearance20;
+            this.pdfView.AnnotationSelectionRectangleAppearance = pathVisualAppearance1;
             this.pdfView.ContentPosition = new System.Drawing.Point(0, 0);
-            this.pdfView.DefaultCircleAnnotationAppearance = pathVisualAppearance21;
-            this.pdfView.DefaultCloudSquareAnnotationAppearance = pathVisualAppearance22;
-            this.pdfView.DefaultFileAttachmentAnnotationAppearance = pathVisualAppearance23;
-            this.pdfView.DefaultFormFieldAppearance = pathVisualAppearance24;
-            this.pdfView.DefaultFreeTextAnnotationAppearance = pathVisualAppearance25;
-            this.pdfView.DefaultHighlightAnnotationAppearance = pathVisualAppearance26;
-            this.pdfView.DefaultInkAnnotationAppearance = pathVisualAppearance27;
-            this.pdfView.DefaultLineAnnotationAppearance = pathVisualAppearance28;
-            this.pdfView.DefaultLinkAnnotationAppearance = pathVisualAppearance29;
-            this.pdfView.DefaultPolylineAnnotationAppearance = pathVisualAppearance30;
-            this.pdfView.DefaultRubberStampAnnotationAppearance = pathVisualAppearance31;
-            this.pdfView.DefaultSquareAnnotationAppearance = pathVisualAppearance32;
-            this.pdfView.DefaultSquigglyAnnotationAppearance = pathVisualAppearance33;
-            this.pdfView.DefaultStrikeoutAnnotationAppearance = pathVisualAppearance34;
-            this.pdfView.DefaultTextAnnotationAppearance = pathVisualAppearance35;
-            this.pdfView.DefaultUnderlineAnnotationAppearance = pathVisualAppearance36;
+            this.pdfView.DefaultCircleAnnotationAppearance = pathVisualAppearance2;
+            this.pdfView.DefaultCloudSquareAnnotationAppearance = pathVisualAppearance3;
+            this.pdfView.DefaultFileAttachmentAnnotationAppearance = pathVisualAppearance4;
+            this.pdfView.DefaultFormFieldAppearance = pathVisualAppearance5;
+            this.pdfView.DefaultFreeTextAnnotationAppearance = pathVisualAppearance6;
+            this.pdfView.DefaultHighlightAnnotationAppearance = pathVisualAppearance7;
+            this.pdfView.DefaultInkAnnotationAppearance = pathVisualAppearance8;
+            this.pdfView.DefaultLineAnnotationAppearance = pathVisualAppearance9;
+            this.pdfView.DefaultLinkAnnotationAppearance = pathVisualAppearance10;
+            this.pdfView.DefaultPolylineAnnotationAppearance = pathVisualAppearance11;
+            this.pdfView.DefaultRubberStampAnnotationAppearance = pathVisualAppearance12;
+            this.pdfView.DefaultSquareAnnotationAppearance = pathVisualAppearance13;
+            this.pdfView.DefaultSquigglyAnnotationAppearance = pathVisualAppearance14;
+            this.pdfView.DefaultStrikeoutAnnotationAppearance = pathVisualAppearance15;
+            this.pdfView.DefaultTextAnnotationAppearance = pathVisualAppearance16;
+            this.pdfView.DefaultUnderlineAnnotationAppearance = pathVisualAppearance17;
             this.pdfView.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pdfView.Document = this.pdfDocument;
             this.pdfView.GraphicRendererFactory = null;
             this.pdfView.Location = new System.Drawing.Point(0, 0);
             this.pdfView.Name = "pdfView";
-            this.pdfView.PageDisplayLayout = pdfColumnBasedPageDisplayLayout3;
-            this.pdfView.SelectionRectangleAppearance = pathVisualAppearance37;
+            this.pdfView.PageDisplayLayout = pdfColumnBasedPageDisplayLayout1;
+            this.pdfView.SelectionRectangleAppearance = pathVisualAppearance18;
             this.pdfView.Size = new System.Drawing.Size(1154, 739);
             this.pdfView.TabIndex = 1;
             this.pdfView.Text = "DocumentView";
             this.pdfView.TextSearchResultColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(0)))), ((int)(((byte)(120)))), ((int)(((byte)(215)))));
-            this.pdfView.TextSelectionAppearance = pathVisualAppearance38;
+            this.pdfView.TextSelectionAppearance = pathVisualAppearance19;
             this.pdfView.UserInteractionMode = Xfinium.Pdf.View.PdfUserInteractionMode.PanAndScan;
             this.pdfView.ZoomChanged += new System.EventHandler<System.EventArgs>(this.pdfView_ZoomChanged);
             this.pdfView.ZoomModeChanged += new System.EventHandler<System.EventArgs>(this.pdfView_ZoomModeChanged);
@@ -1248,6 +1253,22 @@
             this.tsmOpenFull.Text = "Open in full load mode";
             this.tsmOpenFull.Click += new System.EventHandler(this.tsmOpenFull_Click);
             // 
+            // toolStripSeparator11
+            // 
+            this.toolStripSeparator11.Name = "toolStripSeparator11";
+            this.toolStripSeparator11.Size = new System.Drawing.Size(6, 25);
+            // 
+            // tsbThumbnailsAllowPagesReorder
+            // 
+            this.tsbThumbnailsAllowPagesReorder.CheckOnClick = true;
+            this.tsbThumbnailsAllowPagesReorder.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tsbThumbnailsAllowPagesReorder.Image = ((System.Drawing.Image)(resources.GetObject("tsbThumbnailsAllowPagesReorder.Image")));
+            this.tsbThumbnailsAllowPagesReorder.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tsbThumbnailsAllowPagesReorder.Name = "tsbThumbnailsAllowPagesReorder";
+            this.tsbThumbnailsAllowPagesReorder.Size = new System.Drawing.Size(23, 22);
+            this.tsbThumbnailsAllowPagesReorder.Text = "Allow pages reorder";
+            this.tsbThumbnailsAllowPagesReorder.CheckedChanged += new System.EventHandler(this.tsbThumbnailsAllowPagesReorder_CheckedChanged);
+            // 
             // AppForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -1391,6 +1412,8 @@
         private Xfinium.Pdf.View.PdfThumbnailsView thumbnailsView;
         private System.Windows.Forms.ToolStripButton tsbThumbnailsRotate90CW;
         private System.Windows.Forms.ToolStripButton tsbThumbnailsDelete;
+        private System.Windows.Forms.ToolStripSeparator toolStripSeparator11;
+        private System.Windows.Forms.ToolStripButton tsbThumbnailsAllowPagesReorder;
     }
 }
 

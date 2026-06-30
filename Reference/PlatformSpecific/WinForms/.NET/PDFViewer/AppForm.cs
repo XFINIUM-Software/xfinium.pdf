@@ -121,7 +121,7 @@ namespace PDFViewer
 
         private void tscbxZoom_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if ((tscbxZoom.SelectedItem == null ) || 
+            if ((tscbxZoom.SelectedItem == null) ||
                 !int.TryParse(tscbxZoom.SelectedItem.ToString(), NumberStyles.Integer, CultureInfo.InvariantCulture, out int zoom))
             {
                 zoom = 100;
@@ -497,20 +497,20 @@ namespace PDFViewer
 
         private void tsbThumbnailsRotate90CCW_Click(object sender, EventArgs e)
         {
-			int rotation = pdfDocument.Pages[thumbnailsView.PageNumber].Rotation;
-			rotation -= 90;
-			if (rotation < 0)
-			{
-				rotation += 360;
-			}
+            int rotation = pdfDocument.Pages[thumbnailsView.PageNumber].Rotation;
+            rotation -= 90;
+            if (rotation < 0)
+            {
+                rotation += 360;
+            }
             pdfDocument.Pages[thumbnailsView.PageNumber].Rotation = rotation;
         }
 
         private void tsbThumbnailsRotate90CW_Click(object sender, EventArgs e)
         {
-			int rotation = pdfDocument.Pages[thumbnailsView.PageNumber].Rotation;
-			rotation += 90;
-			rotation %= 360;
+            int rotation = pdfDocument.Pages[thumbnailsView.PageNumber].Rotation;
+            rotation += 90;
+            rotation %= 360;
             pdfDocument.Pages[thumbnailsView.PageNumber].Rotation = rotation;
         }
 
@@ -526,6 +526,11 @@ namespace PDFViewer
             {
                 pdfDocument.Pages.RemoveAt(thumbnailsView.PageNumber);
             }
+        }
+
+        private void tsbThumbnailsAllowPagesReorder_CheckedChanged(object sender, EventArgs e)
+        {
+            thumbnailsView.AllowPagesReorder = tsbThumbnailsAllowPagesReorder.Checked;
         }
 
         private void pdfView_UserInteractionModeChanged(object sender, EventArgs e)
@@ -674,7 +679,7 @@ namespace PDFViewer
             }
         }
 
-        private void ToggleMultiTool (ToolStripButton multiTool, PdfUserInteractionMode userInteractionMode)
+        private void ToggleMultiTool(ToolStripButton multiTool, PdfUserInteractionMode userInteractionMode)
         {
             if (multiTool.Checked)
             {

@@ -183,5 +183,8 @@
   <ItemGroup>
     <Resource Include="Resources\Tab.Thumbnails.png" />
   </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Thumbnails.AllowPagesReorder.png" />
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

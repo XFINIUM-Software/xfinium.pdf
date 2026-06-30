@@ -342,3 +342,4 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
   * Row based - display thumbnails in multiple rows
 - Pages management
   * Rotate and delete pages using optional toolbar or context menu
+  * Reorder pages using drag & drop

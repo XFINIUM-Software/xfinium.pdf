@@ -279,11 +279,16 @@
                                 <Button Command="{Binding ThumbnailsDeleteCommand}" ToolTip="Delete">
                                     <Image Source="/Resources/Thumbnails.Delete.png" Style="{StaticResource ImageDisabled}" />
                                 </Button>
+                                <Separator></Separator>
+                                <ToggleButton x:Name="tglbtnAllowPagesReorder" ToolTip="Allow pages reorder">
+                                    <Image Source="/Resources/Thumbnails.AllowPagesReorder.png" Style="{StaticResource ImageDisabled}" />
+                                </ToggleButton>
                             </ToolBar>
                         </ToolBarTray>
                         <pdfView:PdfThumbnailsView x:Name="thumbnailsView" Grid.Row="1" 
                             Background="LightGray" Zoom="100" DocumentView="{Binding ElementName=documentView}" 
                             BeforePageDelete="thumbnailsView_BeforePageDelete"
+                            AllowPagesReorder="{Binding IsChecked, ElementName=tglbtnAllowPagesReorder, Mode=TwoWay}"
                         />
                     </Grid>
                 </TabItem>
