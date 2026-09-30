@@ -30,27 +30,28 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AppForm));
-            Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout pdfColumnBasedPageDisplayLayout2 = new Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout(0);
+            Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout pdfColumnBasedPageDisplayLayout4 = new Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance40 = new Xfinium.Pdf.View.PathVisualAppearance();
             Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance1 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance2 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance3 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance4 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance5 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance6 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance7 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance8 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance9 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance10 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance11 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance12 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance13 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance14 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance15 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance16 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance17 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance22 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance23 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance24 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance25 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance26 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance27 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance28 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance29 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance30 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance31 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance32 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance33 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance34 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance35 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance36 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance37 = new Xfinium.Pdf.View.PathVisualAppearance();
             Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout pdfColumnBasedPageDisplayLayout1 = new Xfinium.Pdf.View.Layouts.PdfColumnBasedPageDisplayLayout();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance18 = new Xfinium.Pdf.View.PathVisualAppearance();
-            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance19 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance38 = new Xfinium.Pdf.View.PathVisualAppearance();
+            Xfinium.Pdf.View.PathVisualAppearance pathVisualAppearance39 = new Xfinium.Pdf.View.PathVisualAppearance();
             this.tsMain = new System.Windows.Forms.ToolStrip();
             this.tsbOpen = new System.Windows.Forms.ToolStripButton();
             this.tsbSave = new System.Windows.Forms.ToolStripButton();
@@ -81,9 +82,18 @@
             this.tsbThumbnailsRotate90CCW = new System.Windows.Forms.ToolStripButton();
             this.tsbThumbnailsRotate90CW = new System.Windows.Forms.ToolStripButton();
             this.tsbThumbnailsDelete = new System.Windows.Forms.ToolStripButton();
+            this.toolStripSeparator11 = new System.Windows.Forms.ToolStripSeparator();
+            this.tsbThumbnailsAllowPagesReorder = new System.Windows.Forms.ToolStripButton();
             this.thumbnailsView = new Xfinium.Pdf.View.PdfThumbnailsView();
             this.pdfDocument = new Xfinium.Pdf.View.PdfVisualDocument(this.components);
             this.pdfView = new Xfinium.Pdf.View.PdfDocumentView();
+            this.tpBookmarks = new System.Windows.Forms.TabPage();
+            this.documentOutlineView = new Xfinium.Pdf.View.PdfDocumentOutlineView();
+            this.tsBookmarks = new System.Windows.Forms.ToolStrip();
+            this.tsbBookmarksAdd = new System.Windows.Forms.ToolStripButton();
+            this.tsbBookmarksAddBefore = new System.Windows.Forms.ToolStripButton();
+            this.tsbBookmarksAddAfter = new System.Windows.Forms.ToolStripButton();
+            this.tsbBookmarksDelete = new System.Windows.Forms.ToolStripButton();
             this.icons = new System.Windows.Forms.ImageList(this.components);
             this.tsAnnotations = new System.Windows.Forms.ToolStrip();
             this.tsbAnnotationsEdit = new System.Windows.Forms.ToolStripButton();
@@ -150,8 +160,6 @@
             this.cmsOpen = new System.Windows.Forms.ContextMenuStrip(this.components);
             this.tsmpOpenIncremental = new System.Windows.Forms.ToolStripMenuItem();
             this.tsmOpenFull = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolStripSeparator11 = new System.Windows.Forms.ToolStripSeparator();
-            this.tsbThumbnailsAllowPagesReorder = new System.Windows.Forms.ToolStripButton();
             this.tsMain.SuspendLayout();
             this.tscApp.BottomToolStripPanel.SuspendLayout();
             this.tscApp.ContentPanel.SuspendLayout();
@@ -165,6 +173,8 @@
             this.tcAccessories.SuspendLayout();
             this.tpThumbnails.SuspendLayout();
             this.tsThumbnails.SuspendLayout();
+            this.tpBookmarks.SuspendLayout();
+            this.tsBookmarks.SuspendLayout();
             this.tsAnnotations.SuspendLayout();
             this.tsForms.SuspendLayout();
             this.tsTextMarkup.SuspendLayout();
@@ -474,6 +484,7 @@
             // tcAccessories
             // 
             this.tcAccessories.Controls.Add(this.tpThumbnails);
+            this.tcAccessories.Controls.Add(this.tpBookmarks);
             this.tcAccessories.Dock = System.Windows.Forms.DockStyle.Fill;
             this.tcAccessories.ImageList = this.icons;
             this.tcAccessories.Location = new System.Drawing.Point(0, 0);
@@ -539,6 +550,22 @@
             this.tsbThumbnailsDelete.Text = "Delete";
             this.tsbThumbnailsDelete.Click += new System.EventHandler(this.tsbThumbnailsDelete_Click);
             // 
+            // toolStripSeparator11
+            // 
+            this.toolStripSeparator11.Name = "toolStripSeparator11";
+            this.toolStripSeparator11.Size = new System.Drawing.Size(6, 25);
+            // 
+            // tsbThumbnailsAllowPagesReorder
+            // 
+            this.tsbThumbnailsAllowPagesReorder.CheckOnClick = true;
+            this.tsbThumbnailsAllowPagesReorder.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tsbThumbnailsAllowPagesReorder.Image = ((System.Drawing.Image)(resources.GetObject("tsbThumbnailsAllowPagesReorder.Image")));
+            this.tsbThumbnailsAllowPagesReorder.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tsbThumbnailsAllowPagesReorder.Name = "tsbThumbnailsAllowPagesReorder";
+            this.tsbThumbnailsAllowPagesReorder.Size = new System.Drawing.Size(23, 22);
+            this.tsbThumbnailsAllowPagesReorder.Text = "Allow pages reorder";
+            this.tsbThumbnailsAllowPagesReorder.CheckedChanged += new System.EventHandler(this.tsbThumbnailsAllowPagesReorder_CheckedChanged);
+            // 
             // thumbnailsView
             // 
             this.thumbnailsView.AllowDrop = true;
@@ -551,7 +578,8 @@
             this.thumbnailsView.GraphicRendererFactory = null;
             this.thumbnailsView.Location = new System.Drawing.Point(3, 29);
             this.thumbnailsView.Name = "thumbnailsView";
-            this.thumbnailsView.PageDisplayLayout = pdfColumnBasedPageDisplayLayout2;
+            this.thumbnailsView.PageDisplayLayout = pdfColumnBasedPageDisplayLayout4;
+            this.thumbnailsView.SelectionRectangleAppearance = pathVisualAppearance40;
             this.thumbnailsView.Size = new System.Drawing.Size(229, 680);
             this.thumbnailsView.TabIndex = 0;
             this.thumbnailsView.Text = "Thumbnails View";
@@ -561,34 +589,34 @@
             // 
             this.pdfView.AnnotationSelectionRectangleAppearance = pathVisualAppearance1;
             this.pdfView.ContentPosition = new System.Drawing.Point(0, 0);
-            this.pdfView.DefaultCircleAnnotationAppearance = pathVisualAppearance2;
-            this.pdfView.DefaultCloudSquareAnnotationAppearance = pathVisualAppearance3;
-            this.pdfView.DefaultFileAttachmentAnnotationAppearance = pathVisualAppearance4;
-            this.pdfView.DefaultFormFieldAppearance = pathVisualAppearance5;
-            this.pdfView.DefaultFreeTextAnnotationAppearance = pathVisualAppearance6;
-            this.pdfView.DefaultHighlightAnnotationAppearance = pathVisualAppearance7;
-            this.pdfView.DefaultInkAnnotationAppearance = pathVisualAppearance8;
-            this.pdfView.DefaultLineAnnotationAppearance = pathVisualAppearance9;
-            this.pdfView.DefaultLinkAnnotationAppearance = pathVisualAppearance10;
-            this.pdfView.DefaultPolylineAnnotationAppearance = pathVisualAppearance11;
-            this.pdfView.DefaultRubberStampAnnotationAppearance = pathVisualAppearance12;
-            this.pdfView.DefaultSquareAnnotationAppearance = pathVisualAppearance13;
-            this.pdfView.DefaultSquigglyAnnotationAppearance = pathVisualAppearance14;
-            this.pdfView.DefaultStrikeoutAnnotationAppearance = pathVisualAppearance15;
-            this.pdfView.DefaultTextAnnotationAppearance = pathVisualAppearance16;
-            this.pdfView.DefaultUnderlineAnnotationAppearance = pathVisualAppearance17;
+            this.pdfView.DefaultCircleAnnotationAppearance = pathVisualAppearance22;
+            this.pdfView.DefaultCloudSquareAnnotationAppearance = pathVisualAppearance23;
+            this.pdfView.DefaultFileAttachmentAnnotationAppearance = pathVisualAppearance24;
+            this.pdfView.DefaultFormFieldAppearance = pathVisualAppearance25;
+            this.pdfView.DefaultFreeTextAnnotationAppearance = pathVisualAppearance26;
+            this.pdfView.DefaultHighlightAnnotationAppearance = pathVisualAppearance27;
+            this.pdfView.DefaultInkAnnotationAppearance = pathVisualAppearance28;
+            this.pdfView.DefaultLineAnnotationAppearance = pathVisualAppearance29;
+            this.pdfView.DefaultLinkAnnotationAppearance = pathVisualAppearance30;
+            this.pdfView.DefaultPolylineAnnotationAppearance = pathVisualAppearance31;
+            this.pdfView.DefaultRubberStampAnnotationAppearance = pathVisualAppearance32;
+            this.pdfView.DefaultSquareAnnotationAppearance = pathVisualAppearance33;
+            this.pdfView.DefaultSquigglyAnnotationAppearance = pathVisualAppearance34;
+            this.pdfView.DefaultStrikeoutAnnotationAppearance = pathVisualAppearance35;
+            this.pdfView.DefaultTextAnnotationAppearance = pathVisualAppearance36;
+            this.pdfView.DefaultUnderlineAnnotationAppearance = pathVisualAppearance37;
             this.pdfView.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pdfView.Document = this.pdfDocument;
             this.pdfView.GraphicRendererFactory = null;
             this.pdfView.Location = new System.Drawing.Point(0, 0);
             this.pdfView.Name = "pdfView";
             this.pdfView.PageDisplayLayout = pdfColumnBasedPageDisplayLayout1;
-            this.pdfView.SelectionRectangleAppearance = pathVisualAppearance18;
+            this.pdfView.SelectionRectangleAppearance = pathVisualAppearance38;
             this.pdfView.Size = new System.Drawing.Size(1154, 739);
             this.pdfView.TabIndex = 1;
             this.pdfView.Text = "DocumentView";
             this.pdfView.TextSearchResultColor = System.Drawing.Color.FromArgb(((int)(((byte)(128)))), ((int)(((byte)(0)))), ((int)(((byte)(120)))), ((int)(((byte)(215)))));
-            this.pdfView.TextSelectionAppearance = pathVisualAppearance19;
+            this.pdfView.TextSelectionAppearance = pathVisualAppearance39;
             this.pdfView.UserInteractionMode = Xfinium.Pdf.View.PdfUserInteractionMode.PanAndScan;
             this.pdfView.ZoomChanged += new System.EventHandler<System.EventArgs>(this.pdfView_ZoomChanged);
             this.pdfView.ZoomModeChanged += new System.EventHandler<System.EventArgs>(this.pdfView_ZoomModeChanged);
@@ -599,11 +627,91 @@
             this.pdfView.BeforeAnnotationDelete += new System.EventHandler<Xfinium.Pdf.View.PdfVisualAnnotationDeleteEventArgs>(this.pdfView_BeforeAnnotationDelete);
             this.pdfView.AnnotationToolTipContentRequested += new System.EventHandler<Xfinium.Pdf.View.PdfVisualAnnotationToolTipContentRequestedEventArgs>(this.pdfView_AnnotationToolTipContentRequested);
             // 
+            // tpBookmarks
+            // 
+            this.tpBookmarks.Controls.Add(this.documentOutlineView);
+            this.tpBookmarks.Controls.Add(this.tsBookmarks);
+            this.tpBookmarks.ImageIndex = 1;
+            this.tpBookmarks.Location = new System.Drawing.Point(4, 23);
+            this.tpBookmarks.Name = "tpBookmarks";
+            this.tpBookmarks.Padding = new System.Windows.Forms.Padding(3);
+            this.tpBookmarks.Size = new System.Drawing.Size(235, 712);
+            this.tpBookmarks.TabIndex = 1;
+            this.tpBookmarks.ToolTipText = "Bookmarks";
+            this.tpBookmarks.UseVisualStyleBackColor = true;
+            // 
+            // documentOutlineView
+            // 
+            this.documentOutlineView.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.documentOutlineView.Document = this.pdfDocument;
+            this.documentOutlineView.DocumentView = this.pdfView;
+            this.documentOutlineView.LabelEdit = true;
+            this.documentOutlineView.Location = new System.Drawing.Point(3, 28);
+            this.documentOutlineView.Name = "documentOutlineView";
+            this.documentOutlineView.SelectedOutlineItem = null;
+            this.documentOutlineView.Size = new System.Drawing.Size(229, 681);
+            this.documentOutlineView.TabIndex = 1;
+            this.documentOutlineView.BeforeOutlineItemDelete += new System.EventHandler<Xfinium.Pdf.View.PdfVisualOutlineItemDeleteEventArgs>(this.documentOutlineView_BeforeOutlineItemDelete);
+            // 
+            // tsBookmarks
+            // 
+            this.tsBookmarks.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
+            this.tsbBookmarksAdd,
+            this.tsbBookmarksAddBefore,
+            this.tsbBookmarksAddAfter,
+            this.tsbBookmarksDelete});
+            this.tsBookmarks.Location = new System.Drawing.Point(3, 3);
+            this.tsBookmarks.Name = "tsBookmarks";
+            this.tsBookmarks.Size = new System.Drawing.Size(229, 25);
+            this.tsBookmarks.TabIndex = 0;
+            this.tsBookmarks.Text = "toolStrip1";
+            // 
+            // tsbBookmarksAdd
+            // 
+            this.tsbBookmarksAdd.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tsbBookmarksAdd.Image = ((System.Drawing.Image)(resources.GetObject("tsbBookmarksAdd.Image")));
+            this.tsbBookmarksAdd.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tsbBookmarksAdd.Name = "tsbBookmarksAdd";
+            this.tsbBookmarksAdd.Size = new System.Drawing.Size(23, 22);
+            this.tsbBookmarksAdd.ToolTipText = "Add a new bookmark";
+            this.tsbBookmarksAdd.Click += new System.EventHandler(this.tsbBookmarksAdd_Click);
+            // 
+            // tsbBookmarksAddBefore
+            // 
+            this.tsbBookmarksAddBefore.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tsbBookmarksAddBefore.Image = ((System.Drawing.Image)(resources.GetObject("tsbBookmarksAddBefore.Image")));
+            this.tsbBookmarksAddBefore.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tsbBookmarksAddBefore.Name = "tsbBookmarksAddBefore";
+            this.tsbBookmarksAddBefore.Size = new System.Drawing.Size(23, 22);
+            this.tsbBookmarksAddBefore.ToolTipText = "Add a new bookmark before the selected one";
+            this.tsbBookmarksAddBefore.Click += new System.EventHandler(this.tsbBookmarksAddBefore_Click);
+            // 
+            // tsbBookmarksAddAfter
+            // 
+            this.tsbBookmarksAddAfter.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tsbBookmarksAddAfter.Image = ((System.Drawing.Image)(resources.GetObject("tsbBookmarksAddAfter.Image")));
+            this.tsbBookmarksAddAfter.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tsbBookmarksAddAfter.Name = "tsbBookmarksAddAfter";
+            this.tsbBookmarksAddAfter.Size = new System.Drawing.Size(23, 22);
+            this.tsbBookmarksAddAfter.ToolTipText = "Add a new bookmark after the current one";
+            this.tsbBookmarksAddAfter.Click += new System.EventHandler(this.tsbBookmarksAddAfter_Click);
+            // 
+            // tsbBookmarksDelete
+            // 
+            this.tsbBookmarksDelete.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
+            this.tsbBookmarksDelete.Image = ((System.Drawing.Image)(resources.GetObject("tsbBookmarksDelete.Image")));
+            this.tsbBookmarksDelete.ImageTransparentColor = System.Drawing.Color.Magenta;
+            this.tsbBookmarksDelete.Name = "tsbBookmarksDelete";
+            this.tsbBookmarksDelete.Size = new System.Drawing.Size(23, 22);
+            this.tsbBookmarksDelete.Text = "Delete";
+            this.tsbBookmarksDelete.Click += new System.EventHandler(this.tsbBookmarksDelete_Click);
+            // 
             // icons
             // 
             this.icons.ImageStream = ((System.Windows.Forms.ImageListStreamer)(resources.GetObject("icons.ImageStream")));
             this.icons.TransparentColor = System.Drawing.Color.Transparent;
             this.icons.Images.SetKeyName(0, "ThumbnailListView.png");
+            this.icons.Images.SetKeyName(1, "BookmarkGroup.png");
             // 
             // tsAnnotations
             // 
@@ -1253,22 +1361,6 @@
             this.tsmOpenFull.Text = "Open in full load mode";
             this.tsmOpenFull.Click += new System.EventHandler(this.tsmOpenFull_Click);
             // 
-            // toolStripSeparator11
-            // 
-            this.toolStripSeparator11.Name = "toolStripSeparator11";
-            this.toolStripSeparator11.Size = new System.Drawing.Size(6, 25);
-            // 
-            // tsbThumbnailsAllowPagesReorder
-            // 
-            this.tsbThumbnailsAllowPagesReorder.CheckOnClick = true;
-            this.tsbThumbnailsAllowPagesReorder.DisplayStyle = System.Windows.Forms.ToolStripItemDisplayStyle.Image;
-            this.tsbThumbnailsAllowPagesReorder.Image = ((System.Drawing.Image)(resources.GetObject("tsbThumbnailsAllowPagesReorder.Image")));
-            this.tsbThumbnailsAllowPagesReorder.ImageTransparentColor = System.Drawing.Color.Magenta;
-            this.tsbThumbnailsAllowPagesReorder.Name = "tsbThumbnailsAllowPagesReorder";
-            this.tsbThumbnailsAllowPagesReorder.Size = new System.Drawing.Size(23, 22);
-            this.tsbThumbnailsAllowPagesReorder.Text = "Allow pages reorder";
-            this.tsbThumbnailsAllowPagesReorder.CheckedChanged += new System.EventHandler(this.tsbThumbnailsAllowPagesReorder_CheckedChanged);
-            // 
             // AppForm
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -1298,6 +1390,10 @@
             this.tpThumbnails.PerformLayout();
             this.tsThumbnails.ResumeLayout(false);
             this.tsThumbnails.PerformLayout();
+            this.tpBookmarks.ResumeLayout(false);
+            this.tpBookmarks.PerformLayout();
+            this.tsBookmarks.ResumeLayout(false);
+            this.tsBookmarks.PerformLayout();
             this.tsAnnotations.ResumeLayout(false);
             this.tsAnnotations.PerformLayout();
             this.tsForms.ResumeLayout(false);
@@ -1414,6 +1510,13 @@
         private System.Windows.Forms.ToolStripButton tsbThumbnailsDelete;
         private System.Windows.Forms.ToolStripSeparator toolStripSeparator11;
         private System.Windows.Forms.ToolStripButton tsbThumbnailsAllowPagesReorder;
+        private System.Windows.Forms.TabPage tpBookmarks;
+        private System.Windows.Forms.ToolStrip tsBookmarks;
+        private System.Windows.Forms.ToolStripButton tsbBookmarksDelete;
+        private Xfinium.Pdf.View.PdfDocumentOutlineView documentOutlineView;
+        private System.Windows.Forms.ToolStripButton tsbBookmarksAdd;
+        private System.Windows.Forms.ToolStripButton tsbBookmarksAddBefore;
+        private System.Windows.Forms.ToolStripButton tsbBookmarksAddAfter;
     }
 }
 

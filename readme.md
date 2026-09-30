@@ -260,6 +260,7 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Included controls:
   * **PdfDocumentView** - PDF viewer control for displaying and interacting with PDF files
   * **PdfThumbnailsView** - PDF viewer control for displaying PDF page thumbnails
+  * **PdfDocumentOutlineView** - PDF viewer control for displaying PDF bookmarks
 
 #### PdfDocumentView
 - Display PDF files in Windows Forms and WPF applications (.NET and .NET Framework supported)
@@ -343,3 +344,9 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Pages management
   * Rotate and delete pages using optional toolbar or context menu
   * Reorder pages using drag & drop
+
+#### PdfDocumentOutlineView
+- Display PDF bookmarks in Windows Forms and WPF applications (.NET and .NET Framework supported)
+- Interactive bookmarks - click on the bookmarks to navigate to desired section in the PDF document
+- Bookmarks management
+  * Add, edit and delete bookmarks using optional toolbar or context menu

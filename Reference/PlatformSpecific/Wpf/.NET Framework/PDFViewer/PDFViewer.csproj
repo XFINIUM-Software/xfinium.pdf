@@ -67,6 +67,10 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Page Include="BookmarkWindow.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="MainWindow.xaml">
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
@@ -75,6 +79,9 @@
     <Compile Include="App.xaml.cs">
       <DependentUpon>App.xaml</DependentUpon>
       <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="BookmarkWindow.xaml.cs">
+      <DependentUpon>BookmarkWindow.xaml</DependentUpon>
     </Compile>
     <Compile Include="CommandHandler.cs" />
     <Compile Include="MainWindow.Commands.Comment.cs" />
@@ -106,6 +113,7 @@
     <Compile Include="MainWindow.Commands.Activities.cs" />
     <Compile Include="MainWindow.Commands.Search.cs" />
     <Compile Include="MainWindow.Commands.Thumbnails.cs" />
+    <Compile Include="MainWindow.Commands.OutlineItems.cs" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
@@ -185,6 +193,14 @@
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Resources\Thumbnails.AllowPagesReorder.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\OutlineItem.Add.png" />
+    <Resource Include="Resources\OutlineItem.AddAfter.png" />
+    <Resource Include="Resources\OutlineItem.AddBefore.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Resources\Delete.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

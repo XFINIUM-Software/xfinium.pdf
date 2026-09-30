@@ -49,7 +49,7 @@ namespace PDFViewer
 
         private void AppForm_Load(object sender, EventArgs e)
         {
-            pdfDocument.Load(new PdfFixedDocument("..\\..\\..\\..\\..\\..\\..\\..\\SupportFiles\\XFINIUM.PDF.View.pdf"));
+            pdfDocument.Load(new PdfFixedDocument("..\\..\\..\\..\\..\\..\\..\\SupportFiles\\XFINIUM.PDF.View.pdf"));
             tsslFileName.Text = ofd.FileName;
 
             EnableTools(true);
@@ -121,7 +121,7 @@ namespace PDFViewer
 
         private void tscbxZoom_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if ((tscbxZoom.SelectedItem == null) ||
+            if ((tscbxZoom.SelectedItem == null ) || 
                 !int.TryParse(tscbxZoom.SelectedItem.ToString(), NumberStyles.Integer, CultureInfo.InvariantCulture, out int zoom))
             {
                 zoom = 100;
@@ -497,20 +497,20 @@ namespace PDFViewer
 
         private void tsbThumbnailsRotate90CCW_Click(object sender, EventArgs e)
         {
-            int rotation = pdfDocument.Pages[thumbnailsView.PageNumber].Rotation;
-            rotation -= 90;
-            if (rotation < 0)
-            {
-                rotation += 360;
-            }
+			int rotation = pdfDocument.Pages[thumbnailsView.PageNumber].Rotation;
+			rotation -= 90;
+			if (rotation < 0)
+			{
+				rotation += 360;
+			}
             pdfDocument.Pages[thumbnailsView.PageNumber].Rotation = rotation;
         }
 
         private void tsbThumbnailsRotate90CW_Click(object sender, EventArgs e)
         {
-            int rotation = pdfDocument.Pages[thumbnailsView.PageNumber].Rotation;
-            rotation += 90;
-            rotation %= 360;
+			int rotation = pdfDocument.Pages[thumbnailsView.PageNumber].Rotation;
+			rotation += 90;
+			rotation %= 360;
             pdfDocument.Pages[thumbnailsView.PageNumber].Rotation = rotation;
         }
 
@@ -531,6 +531,70 @@ namespace PDFViewer
         private void tsbThumbnailsAllowPagesReorder_CheckedChanged(object sender, EventArgs e)
         {
             thumbnailsView.AllowPagesReorder = tsbThumbnailsAllowPagesReorder.Checked;
+        }
+
+        private void tsbBookmarksAdd_Click(object sender, EventArgs e)
+        {
+            BookmarkForm addBookmarkForm = new BookmarkForm();
+            addBookmarkForm.LoadPages(pdfDocument.Pages);
+            if (addBookmarkForm.ShowDialog() == DialogResult.OK)
+            {
+                PdfVisualOutlineItemCollection items = documentOutlineView.SelectedOutlineItem == null ? pdfDocument.VisualOutline : documentOutlineView.SelectedOutlineItem.Items;
+                items.Add(addBookmarkForm.OutlineItem);
+            }
+        }
+
+        private void tsbBookmarksAddBefore_Click(object sender, EventArgs e)
+        {
+            if (documentOutlineView.SelectedOutlineItem == null)
+            {
+                MessageBox.Show("Please select a bookmark to add before.", ApplicationName, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            BookmarkForm addBookmarkForm = new BookmarkForm();
+            addBookmarkForm.LoadPages(pdfDocument.Pages);
+            if (addBookmarkForm.ShowDialog() == DialogResult.OK)
+            {
+                PdfVisualOutlineItemCollection items = documentOutlineView.SelectedOutlineItem.Parent == null ? pdfDocument.VisualOutline : documentOutlineView.SelectedOutlineItem.Parent.Items;
+                items.Insert(items.IndexOf(documentOutlineView.SelectedOutlineItem), addBookmarkForm.OutlineItem);
+            }
+        }
+
+        private void tsbBookmarksAddAfter_Click(object sender, EventArgs e)
+        {
+            if (documentOutlineView.SelectedOutlineItem == null)
+            {
+                MessageBox.Show("Please select a bookmark to add after.", ApplicationName, MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            BookmarkForm addBookmarkForm = new BookmarkForm();
+            addBookmarkForm.LoadPages(pdfDocument.Pages);
+            if (addBookmarkForm.ShowDialog() == DialogResult.OK)
+            {
+                PdfVisualOutlineItemCollection items = documentOutlineView.SelectedOutlineItem.Parent == null ? pdfDocument.VisualOutline : documentOutlineView.SelectedOutlineItem.Parent.Items;
+                items.Insert(items.IndexOf(documentOutlineView.SelectedOutlineItem) + 1, addBookmarkForm.OutlineItem);
+            }
+        }
+
+        private void tsbBookmarksDelete_Click(object sender, EventArgs e)
+        {
+            if (MessageBox.Show("Are you sure you want to delete the selected bookmark?", ApplicationName, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes)
+            {
+                PdfVisualOutlineItem selectedItem = documentOutlineView.SelectedOutlineItem;
+                if (selectedItem != null)
+                {
+                    if (selectedItem.Parent == null)
+                    {
+                        pdfDocument.VisualOutline.Remove(selectedItem);
+                    }
+                    else
+                    {
+                        selectedItem.Parent.Items.Remove(selectedItem);
+                    }
+                }
+            }
         }
 
         private void pdfView_UserInteractionModeChanged(object sender, EventArgs e)
@@ -648,6 +712,11 @@ namespace PDFViewer
             e.AllowDelete = MessageBox.Show("Are you sure you want to delete the current page?", ApplicationName, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
         }
 
+        private void documentOutlineView_BeforeOutlineItemDelete(object sender, PdfVisualOutlineItemDeleteEventArgs e)
+        {
+            e.AllowDelete = MessageBox.Show("Are you sure you want to delete the selected bookmark?", ApplicationName, MessageBoxButtons.YesNo, MessageBoxIcon.Question) == DialogResult.Yes;
+        }
+
         private void EnableTools(bool enable)
         {
             tsbSave.Enabled = enable;
@@ -679,7 +748,7 @@ namespace PDFViewer
             }
         }
 
-        private void ToggleMultiTool(ToolStripButton multiTool, PdfUserInteractionMode userInteractionMode)
+        private void ToggleMultiTool (ToolStripButton multiTool, PdfUserInteractionMode userInteractionMode)
         {
             if (multiTool.Checked)
             {

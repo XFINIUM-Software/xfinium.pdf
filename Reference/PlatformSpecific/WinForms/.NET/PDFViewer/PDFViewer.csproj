@@ -17,7 +17,7 @@
     <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="XFINIUM.PDF.View.NET.WinForms" Version="15.3.1.0" />
+    <PackageReference Include="XFINIUM.PDF.View.NET.WinForms" Version="15.4.0.0" />
   </ItemGroup>
 
 </Project>
