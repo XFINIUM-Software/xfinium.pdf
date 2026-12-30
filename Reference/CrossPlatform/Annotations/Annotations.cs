@@ -725,7 +725,7 @@ namespace Xfinium.Pdf.Samples
                 "Open the file with Adobe Acrobat, right click on the annotation and select \"Apply redactions\". The text under the annotation will be redacted.", 
                 helvetica, blackBrush, 50, 110);
 
-            PdfFormXObject redactionAppearance = new PdfFormXObject(250, 150);
+            PdfAnnotationAppearance redactionAppearance = new PdfAnnotationAppearance(250, 150);
             redactionAppearance.Graphics.DrawRectangle(new PdfBrush(PdfRgbColor.LightGreen),
                 0, 0, redactionAppearance.Width, redactionAppearance.Height);
             PdfStringAppearanceOptions sao = new PdfStringAppearanceOptions();
