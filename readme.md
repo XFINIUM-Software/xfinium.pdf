@@ -20,7 +20,7 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Universal Windows Platform
 - .NET Core 2.x/3.x
 - .NET Standard 2.x
-- .NET 5 / 6 / 7 / 8/ 9 / 10
+- .NET 5 / 6 / 7 / 8/ 9 / 10 / 11
 
 ### DOCUMENT FEATURES
 - Create and load PDF documents from files and streams
@@ -138,35 +138,35 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - SVG to PDF conversion
 
 ### BARCODES
-- Built in vector barcode engine, no barcode images or barcode fonts
-- Unidimensional barcodes:
-  - Generic barcodes: Codabar, Code 11, Code 25, Code 25 Interleaved, Code 39, Code 39 Extended, Code 93, Code 93 Extended, Code 128 A, Code 128 B, Code 128 C, COOP 25, Matrix 25, MSI/Plessey
-  - Pharmaceutical barcodes: Code 32, Pharmacode, PZN (Pharma-Zentral-Nummer)
-  - EAN/UPC barcodes: EAN 128, EAN-13, EAN-8, ISBN, ISMN, ISSN, JAN-13, UPC-A, UPC-E
-  - Postal and transportation barcodes: FedEx Ground 96, IATA 25, Identcode, Leitcode, KIX, Planet, PostNet, RM4SCC, SCC-14, SingaporePost, SSCC-18, USPS FIM, USPS Horizontal, USPS PIC
-- Bidimensional barcodes:
-  - DataMatrix, QR, PDF417, Micro PDF417, Codablock F, Code 16K
+  - Built in vector barcode engine, no barcode images or barcode fonts
+  - Unidimensional barcodes:
+    * Generic barcodes: Codabar, Code 11, Code 25, Code 25 Interleaved, Code 39, Code 39 Extended, Code 93, Code 93 Extended, Code 128 A, Code 128 B, Code 128 C, COOP 25, Matrix 25, MSI/Plessey
+    * Pharmaceutical barcodes: Code 32, Pharmacode, PZN (Pharma-Zentral-Nummer)
+    * EAN/UPC barcodes: EAN 128, EAN-13, EAN-8, ISBN, ISMN, ISSN, JAN-13, UPC-A, UPC-E
+    * Postal and transportation barcodes: FedEx Ground 96, IATA 25, Identcode, Leitcode, KIX, Planet, PostNet, RM4SCC, SCC-14, SingaporePost, SSCC-18, USPS FIM, USPS Horizontal, USPS PIC
+  - Bidimensional barcodes:
+    * DataMatrix, QR, PDF417, Micro PDF417, Codablock F, Code 16K
 
 ### PDF ANNOTATIONS
-- Add, edit and remove PDF annotations
-- Standard and custom appearance for annotations
-- Flatten annotations
-- Supported annotations:
-  - Text (sticky notes) annotations
-  - Rubber stamp annotations
-  - Square and circle annotations
-  - File attachment annotations
-  - Link annotations (hyperlinks)
-  - Line annotations
-  - Ink annotations
-  - Polygon and polyline annotations
-  - Text markup annotations: highlight, underline, strikeout, squiggly
-  - Free text (typewriter) annotations
-  - Sound annotations
-  - Movie annotations
-  - Rich media annotations
-  - Redaction annotations
-  - 3D annotations with support for: views, projections, lighting schemes, cross sections, backgrounds and animations
+  - Add, edit and remove PDF annotations
+  - Standard and custom appearance for annotations
+  - Flatten annotations
+  - Supported annotations:
+    * Text (sticky notes) annotations
+    * Rubber stamp annotations
+    * Square and circle annotations
+    * File attachment annotations
+    * Link annotations (hyperlinks)
+    * Line annotations
+    * Ink annotations
+    * Polygon and polyline annotations
+    * Text markup annotations: highlight, underline, strikeout, squiggly
+    * Free text (typewriter) annotations
+    * Sound annotations
+    * Movie annotations
+    * Rich media annotations
+    * Redaction annotations
+    * 3D annotations with support for: views, projections, lighting schemes, cross sections, backgrounds and animations
 
 ### PDF FORMS (Acrobat forms)
 - Create, load and save PDF forms
@@ -178,19 +178,19 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Form actions (see PDF actions)
 
 ### PDF ACTIONS
-- Add, edit and remove PDF actions
-- Set actions at document level, page level, annotation level and form field level
-- Supported actions:
-  - GoTo actions - go to destinations in current PDF file
-  - Remote GoTo actions - go to destinations in external PDF files
-  - GoTo 3D view actions - activate a specific view in a 3D annotation
-  - Launch actions - launch executables and files
-  - URI actions - go to a web based destination
-  - Named actions - predefined PDF actions
-  - Javascript actions - execute Javascript code
-  - Submit form actions - submit form data to a server
-  - Reset form actions - reset form fields to default values
-  - Hide actions - show or hide form fields
+  - Add, edit and remove PDF actions
+  - Set actions at document level, page level, annotation level and form field level
+  - Supported actions:
+    * GoTo actions - go to destinations in current PDF file
+    * Remote GoTo actions - go to destinations in external PDF files
+    * GoTo 3D view actions - activate a specific view in a 3D annotation
+    * Launch actions - launch executables and files
+    * URI actions - go to a web based destination
+    * Named actions - predefined PDF actions
+    * Javascript actions - execute Javascript code
+    * Submit form actions - submit form data to a server
+    * Reset form actions - reset form fields to default values
+    * Hide actions - show or hide form fields
 
 ### PDF FUNCTIONS
 - Sample based functions (Type 0)
@@ -236,117 +236,117 @@ If you are looking a feature that is not listed, feel free to  [contact us](http
 - Supported COS objects: strings, numbers, names, booleans, nulls, arrays, dictionaries and streams
 
 ### PDF RENDERING (Viewer Edition Only)
-- Render PDF pages to images: RAW, BMP, GIF, JPG, PNG and TIFF
-- ARGB, RGBA, BGRA, RGB, BGR and Grayscale byte layouts for RAW images
-- PDF to multipage TIFF (color / grayscale / B&W CCITT G4),
-- Supported PDF features for rendering:
-  - Filters: Flate, LZW, ASCII 85, ASCII Hex, CCITT Fax, DCT, JBIG2
-  - Colorspaces: RGB, CMYK, Gray, CalRGB, CalGray, Lab, ICC, Indexed,  Separation, DeviceN
-  - Shadings: function based, axial and radial
-  - Patterns: colored, uncolored and shading
-  - Blend modes: all
-  - Vector graphics: move to, line to, curve to (c, y and v), line width, line cap, line join, stroke, fill, form XObject
-  - Images: Raw, Jpeg, Ccitt, Jbig2; Inline images
-  - Image masks: soft masks, stencil masks, chroma key masks
-  - Soft masks
-  - Fonts: standard 14 PDF fonts, TrueType, Type 1 (Postscript and CFF), Type3, CID fonts, Embedded fonts
-  - Font substitution
-  - Annotations: all types
-  - Form fields: all types
-- Selective page content rendering: turn on/off vector graphics, text, images, annotations and form fields
-- Support for external graphic engines for improved rendering speed
+  - Render PDF pages to images: RAW, BMP, GIF, JPG, PNG and TIFF
+  - ARGB, RGBA, BGRA, RGB, BGR and Grayscale byte layouts for RAW images
+  - PDF to multipage TIFF (color / grayscale / B&W CCITT G4),
+  - Supported PDF features for rendering:
+    * Filters: Flate, LZW, ASCII 85, ASCII Hex, CCITT Fax, DCT, JBIG2
+    * Colorspaces: RGB, CMYK, Gray, CalRGB, CalGray, Lab, ICC, Indexed,  Separation, DeviceN
+    * Shadings: function based, axial and radial
+    * Patterns: colored, uncolored and shading
+    * Blend modes: all
+    * Vector graphics: move to, line to, curve to (c, y and v), line width, line cap, line join, stroke, fill, form XObject
+    * Images: Raw, Jpeg, Ccitt, Jbig2; Inline images
+    * Image masks: soft masks, stencil masks, chroma key masks
+    * Soft masks
+    * Fonts: standard 14 PDF fonts, TrueType, Type 1 (Postscript and CFF), Type3, CID fonts, Embedded fonts
+    * Font substitution
+    * Annotations: all types
+    * Form fields: all types
+  - Selective page content rendering: turn on/off vector graphics, text, images, annotations and form fields
+  - Support for external graphic engines for improved rendering speed
 
 ### PDF VIEWING (Viewer Edition Only)
-- Included controls:
-  * **PdfDocumentView** - PDF viewer control for displaying and interacting with PDF files
-  * **PdfThumbnailsView** - PDF viewer control for displaying PDF page thumbnails
-  * **PdfDocumentOutlineView** - PDF viewer control for displaying PDF bookmarks
-
+  - Included controls:
+    * **PdfDocumentView** - PDF viewer control for displaying and interacting with PDF files
+    * **PdfThumbnailsView** - PDF viewer control for displaying PDF page thumbnails
+    * **PdfDocumentOutlineView** - PDF viewer control for displaying the bookmarks in a PDF file
+	
 #### PdfDocumentView
-- Display PDF files in Windows Forms and WPF applications (.NET and .NET Framework supported)
-- Document zoom
-  * Fixed value zoom (100%, 200%, etc)
-  * Pinch-to-Zoom support
-  * CTRL + mouse wheel zoom
-- Flexible page layouts
-  * Column based layout - display pages in multiple columns
-  * Row based - display pages in multiple rows
-  * Fixed grid - display a fixed grid (m*n) of pages
-- Pages management
-  * Add/delete pages
-  * Rotate pages
-  * Default page context menu to rotate or delete pages
-- Content selection
-  * Select text
-  * Select rectangular are on the page
-  * CTRL-C to copy selected text
-- Text search
-  * Search current page / visible pages / all pages in a document
-  * Highlight all search results or highlight search results one by one
-  * Search options: case sensitive, accent sensitive, match whole word, regex search
-- Highlight text
-  * Highlight
-  * Flat underline
-  * Squiggly underline
-  * Strikeout
-- Annotations
-  * Add new annotations
-    - Text
-    - Rubber stamp
-    - Circle
-    - Square
-    - Cloud square
-    - Line
-    - Polyline
-    - Polygon
-    - Cloud polygon
-    - Ink
-    - Link
-    - File attachment
-    - Free text
-  * Edit and remove annotations from code or using the default annotation context menu
-  * Move and resize annotations
-  * Select one or more annotations (CTRL + mouse or draw a selection rectangle) for group manipulation
-- PDF Forms
-  * Fill PDF forms
-  * Add new form fields
-    - Textbox
-    - CheckBox
-    - RadioButton
-    - ComboBox
-    - ListBox
-    - PushButton
-    - Signature
-  * Edit and remove form fields from code or using the default field context menu
-  * Select one or more fields (CTRL + mouse or draw a selection rectangle) for group manipulation
-  * Extended form design operations
-    - Align left
-    - Align center
-    - Align right
-    - Align top
-    - Align middle
-    - Align bottom
-    - Center horizontally
-    - Center vertically
-    - Center both
-    - Make same width
-    - Make same height
-    - Make same size
-    - Distribute horizontally
-    - Distribute vertically
+  - Display PDF files in Windows Forms and WPF applications (.NET and .NET Framework supported)
+  - Document zoom
+    * Fixed value zoom (100%, 200%, etc)
+    * Pinch-to-Zoom support
+    * CTRL + mouse wheel zoom
+  - Flexible page layouts
+    * Column based layout - display pages in multiple columns
+    * Row based - display pages in multiple rows
+    * Fixed grid - display a fixed grid (m*n) of pages
+  - Pages management
+    * Add/delete pages
+    * Rotate pages
+    * Default page context menu to rotate or delete pages
+  - Content selection
+    * Select text
+    * Select rectangular area on the page
+    * CTRL-C to copy selected text
+  - Text search
+    * Search current page / visible pages / all pages in a document
+    * Highlight all search results or highlight search results one by one
+    * Search options: case sensitive, accent sensitive, match whole word, regex search
+  - Highlight text
+    * Highlight
+    * Flat underline
+    * Squiggly underline
+    * Strikeout
+  - Annotations
+    * Add new annotations
+      - Text
+      - Rubber stamp
+      - Circle
+      - Square
+      - Cloud square
+      - Line
+      - Polyline
+      - Polygon
+      - Cloud polygon
+      - Ink
+      - Link
+      - File attachment
+      - Free text
+    * Edit and remove annotations from code or using the default annotation context menu
+    * Move and resize annotations
+    * Select one or more annotations (CTRL + mouse or draw a selection rectangle) for group manipulation
+  - PDF Forms
+    * Fill PDF forms
+    * Add new form fields
+      - Textbox
+      - CheckBox
+      - RadioButton
+      - ComboBox
+      - ListBox
+      - PushButton
+      - Signature
+    * Edit and remove form fields from code or using the default field context menu
+    * Select one or more fields (CTRL + mouse or draw a selection rectangle) for group manipulation
+    * Extended form design operations
+      - Align left
+      - Align center
+      - Align right
+      - Align top
+      - Align middle
+      - Align bottom
+      - Center horizontally
+      - Center vertically
+      - Center both
+      - Make same width
+      - Make same height
+      - Make same size
+      - Distribute horizontally
+      - Distribute vertically
 
 #### PdfThumbnailsView
-- Display PDF page thumbnails in Windows Forms and WPF applications (.NET and .NET Framework supported)
-- Thumbnail zoom - adjust thumbnails to desired size
-- Flexible page layouts
-  * Column based layout - display thumbnails in multiple columns with dynamic columns support
-  * Row based - display thumbnails in multiple rows
-- Pages management
-  * Rotate and delete pages using optional toolbar or context menu
-  * Reorder pages using drag & drop
+  - Display PDF page thumbnails in Windows Forms and WPF applications (.NET and .NET Framework supported)
+  - Thumbnail zoom - adjust thumbnails size to desired size
+  - Flexible page layouts
+    * Column based layout - display thumbnails in multiple columns with dynamic columns support
+    * Row based - display thumbnails in multiple rows
+  - Pages management
+    * Rotate and delete pages using optional toolbar or context menu
+    * Reorder pages using drag & drop
 
 #### PdfDocumentOutlineView
-- Display PDF bookmarks in Windows Forms and WPF applications (.NET and .NET Framework supported)
-- Interactive bookmarks - click on the bookmarks to navigate to desired section in the PDF document
-- Bookmarks management
-  * Add, edit and delete bookmarks using optional toolbar or context menu
+  - Display PDF bookmarks in Windows Forms and WPF applications (.NET and .NET Framework supported)
+  - Interactive bookmarks - click on the bookmarks to navigate to desired section in the PDF document
+  - Bookmarks management
+    * Add, edit and delete bookmarks using optional toolbar or context menu
